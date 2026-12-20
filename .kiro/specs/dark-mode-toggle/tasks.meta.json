@@ -1,0 +1,52 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Implement `toggleTheme`, `resolveInitialTheme`, and `persistTheme`": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797724458902
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797724466539
+      }
+    ],
+    "2. Checkpoint — ensure all ThemeController tests pass": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797724459151
+      }
+    ],
+    "3.1 Add `[data-theme=\"dark\"]` token block": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797724459766
+      }
+    ],
+    "4.1 Add `#theme-toggle` button to `index.html` and position it in `css/styles.css`": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797724459885
+      }
+    ],
+    "4.2 Implement `applyTheme` and boot/click wiring in `js/app.js`": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797724460046
+      }
+    ],
+    "5. Final checkpoint — ensure all tests pass": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797724460255
+      }
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "pbtResults": {
+    "2.13 Write property test for timer state-machine integrity": {
+      "status": "passed",
+      "lastRunTimestamp": 1797617701516
+    },
+    "2.9 Write property tests for link append and deletion invariants": {
+      "status": "passed",
+      "lastRunTimestamp": 1797636292656
+    },
+    "2.3 Write property test for task text validation": {
+      "status": "passed",
+      "lastRunTimestamp": 1797636300277
+    },
+    "2.5 Write property test for quick link validation": {
+      "status": "passed",
+      "lastRunTimestamp": 1797636305013
+    },
+    "2.7 Write property tests for task append, edit, and toggle": {
+      "status": "passed",
+      "lastRunTimestamp": 1797636310623
+    },
+    "2.15 Write property tests for storage round trip and persistence failure": {
+      "status": "passed",
+      "lastRunTimestamp": 1797636314752
+    }
+  },
+  "executionHistory": {
+    "1. Scaffold project structure and core namespace": [
+      {
+        "executionId": "e5acddf3-b7ec-4db6-bb8d-9eca21714059",
+        "chatSessionId": "sess_b971e1b9-b440-4400-b8e9-c406a7a66ade",
+        "timestamp": 1797614842829
+      },
+      {
+        "executionId": "e5acddf3-b7ec-4db6-bb8d-9eca21714059",
+        "chatSessionId": "sess_b971e1b9-b440-4400-b8e9-c406a7a66ade",
+        "timestamp": 1797614904604
+      }
+    ],
+    "2.1 Set up the development-only property-test harness": [
+      {
+        "executionId": "058ae63a-ba80-4e3c-baa0-bde7cb09aca9",
+        "chatSessionId": "sess_8bd02ccf-d54c-4647-816a-a9876c035bed",
+        "timestamp": 1797614965439
+      },
+      {
+        "executionId": "058ae63a-ba80-4e3c-baa0-bde7cb09aca9",
+        "chatSessionId": "sess_8bd02ccf-d54c-4647-816a-a9876c035bed",
+        "timestamp": 1797615236151
+      }
+    ],
+    "2.2 Implement task text validation predicates": [
+      {
+        "executionId": "bc5d3bf5-19f1-4ff5-b58e-2cc41f40f0ff",
+        "chatSessionId": "sess_18026d0d-aab4-41c3-a22d-dda1d1dc7702",
+        "timestamp": 1797615264389
+      },
+      {
+        "executionId": "bc5d3bf5-19f1-4ff5-b58e-2cc41f40f0ff",
+        "chatSessionId": "sess_18026d0d-aab4-41c3-a22d-dda1d1dc7702",
+        "timestamp": 1797615341344
+      }
+    ],
+    "2.4 Implement quick link validation predicates": [
+      {
+        "executionId": "7716cfa5-df0f-42a6-99ce-fe4b60153c45",
+        "chatSessionId": "sess_6234e85c-93c6-4163-93d0-5545d14b7c26",
+        "timestamp": 1797615475687
+      },
+      {
+        "executionId": "7716cfa5-df0f-42a6-99ce-fe4b60153c45",
+        "chatSessionId": "sess_6234e85c-93c6-4163-93d0-5545d14b7c26",
+        "timestamp": 1797615574278
+      }
+    ],
+    "2.6 Implement task collection operations": [
+      {
+        "executionId": "945af9c4-3478-48d2-9b72-f328ff36882c",
+        "chatSessionId": "sess_882d2e8b-dda4-4488-9188-22cad5684eb2",
+        "timestamp": 1797615604789
+      },
+      {
+        "executionId": "945af9c4-3478-48d2-9b72-f328ff36882c",
+        "chatSessionId": "sess_882d2e8b-dda4-4488-9188-22cad5684eb2",
+        "timestamp": 1797615709096
+      }
+    ],
+    "2.8 Implement quick link collection operations": [
+      {
+        "executionId": "887ef292-07a3-4454-8478-8f3cbbc741d0",
+        "chatSessionId": "sess_cacaee48-aead-43a3-9b57-a15a7baeb9fe",
+        "timestamp": 1797615754128
+      },
+      {
+        "executionId": "887ef292-07a3-4454-8478-8f3cbbc741d0",
+        "chatSessionId": "sess_cacaee48-aead-43a3-9b57-a15a7baeb9fe",
+        "timestamp": 1797615895695
+      }
+    ],
+    "2.10 Implement salutation and clock formatting": [
+      {
+        "executionId": "5725b6ab-dd04-4015-8cd1-18473c151221",
+        "chatSessionId": "sess_aed83667-480e-4bd5-90e0-000ca87b898a",
+        "timestamp": 1797615935810
+      },
+      {
+        "executionId": "5725b6ab-dd04-4015-8cd1-18473c151221",
+        "chatSessionId": "sess_aed83667-480e-4bd5-90e0-000ca87b898a",
+        "timestamp": 1797616084304
+      }
+    ],
+    "2.12 Implement timer domain functions": [
+      {
+        "executionId": "1dc22f21-aea4-4bf9-8f6b-4adec450708b",
+        "chatSessionId": "sess_e09c9fac-fc0b-476a-991c-eba07d5bc592",
+        "timestamp": 1797616130411
+      },
+      {
+        "executionId": "1dc22f21-aea4-4bf9-8f6b-4adec450708b",
+        "chatSessionId": "sess_e09c9fac-fc0b-476a-991c-eba07d5bc592",
+        "timestamp": 1797616258567
+      }
+    ],
+    "2.14 Implement storage mapping and guarded persistence": [
+      {
+        "executionId": "3ba802f2-2e81-4d9f-ba2c-94b6b14ffe55",
+        "chatSessionId": "sess_76dc4b14-afc7-4a02-b283-49c1e39ea944",
+        "timestamp": 1797616329185
+      },
+      {
+        "executionId": "3ba802f2-2e81-4d9f-ba2c-94b6b14ffe55",
+        "chatSessionId": "sess_76dc4b14-afc7-4a02-b283-49c1e39ea944",
+        "timestamp": 1797616538632
+      }
+    ],
+    "2. Implement pure core logic with property tests": [
+      {
+        "executionId": "3ba802f2-2e81-4d9f-ba2c-94b6b14ffe55",
+        "chatSessionId": "sess_76dc4b14-afc7-4a02-b283-49c1e39ea944",
+        "timestamp": 1797616538670
+      }
+    ],
+    "3. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "fd1d7fdc-f283-487f-94a5-d3ed463afe73",
+        "chatSessionId": "sess_3373549a-8d1e-4a09-83a7-7b5c641e398e",
+        "timestamp": 1797616594609
+      },
+      {
+        "executionId": "fd1d7fdc-f283-487f-94a5-d3ed463afe73",
+        "chatSessionId": "sess_3373549a-8d1e-4a09-83a7-7b5c641e398e",
+        "timestamp": 1797616949978
+      }
+    ],
+    "4. Build the static HTML page": [
+      {
+        "executionId": "89cdb454-e968-456f-a8e7-625400093137",
+        "chatSessionId": "sess_0832aa6a-9a50-4cb7-b4d9-2dfe6cbd4eb4",
+        "timestamp": 1797616979496
+      },
+      {
+        "executionId": "89cdb454-e968-456f-a8e7-625400093137",
+        "chatSessionId": "sess_0832aa6a-9a50-4cb7-b4d9-2dfe6cbd4eb4",
+        "timestamp": 1797617031718
+      }
+    ],
+    "5. Implement the stylesheet": [
+      {
+        "executionId": "6a53996c-b72d-4a6f-99b6-693ba5deed5e",
+        "chatSessionId": "sess_4678264f-c4fe-4a24-a063-0b2bbcd8dd3b",
+        "timestamp": 1797617071598
+      },
+      {
+        "executionId": "6a53996c-b72d-4a6f-99b6-693ba5deed5e",
+        "chatSessionId": "sess_4678264f-c4fe-4a24-a063-0b2bbcd8dd3b",
+        "timestamp": 1797617210684
+      }
+    ],
+    "6.1 Implement state, boot sequence, and restore rendering": [
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797617289258
+      },
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797617407947
+      }
+    ],
+    "6.2 Implement the greeting controller": [
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797617412729
+      },
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797617487840
+      }
+    ],
+    "6.3 Implement the timer controller": [
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797617492475
+      },
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797617844755
+      }
+    ],
+    "6.4 Implement the todo controller": [
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797617849926
+      },
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797618029905
+      }
+    ],
+    "6.5 Implement the quick links controller": [
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797618033463
+      },
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797618272566
+      }
+    ],
+    "6.6 Implement the render engine and event delegation": [
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797618277445
+      },
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797618400631
+      }
+    ],
+    "6. Wire DOM controllers and rendering": [
+      {
+        "executionId": "15368fdd-b929-4ca9-8638-b05bf484679d",
+        "chatSessionId": "sess_d20accfc-f69e-498e-bd8b-02bc0c10914b",
+        "timestamp": 1797618400696
+      }
+    ],
+    "7. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "6d6d761f-32d4-4188-a9a3-befa72d3c34c",
+        "chatSessionId": "sess_e4e1ece1-e038-4875-901c-3330c47c8398",
+        "timestamp": 1797635977175
+      },
+      {
+        "executionId": "6d6d761f-32d4-4188-a9a3-befa72d3c34c",
+        "chatSessionId": "sess_e4e1ece1-e038-4875-901c-3330c47c8398",
+        "timestamp": 1797636018923
+      }
+    ],
+    "8.1 Implement layout and zero-network verification script": [
+      {
+        "executionId": "46856b0c-7758-44b1-89c6-fcbd89e4f01d",
+        "chatSessionId": "sess_c40e111d-8e1d-4a92-b4f4-8ba413288944",
+        "timestamp": 1797636047384
+      },
+      {
+        "executionId": "46856b0c-7758-44b1-89c6-fcbd89e4f01d",
+        "chatSessionId": "sess_c40e111d-8e1d-4a92-b4f4-8ba413288944",
+        "timestamp": 1797636140531
+      }
+    ],
+    "8. Add static verification checks to the harness": [
+      {
+        "executionId": "46856b0c-7758-44b1-89c6-fcbd89e4f01d",
+        "chatSessionId": "sess_c40e111d-8e1d-4a92-b4f4-8ba413288944",
+        "timestamp": 1797636140650
+      }
+    ],
+    "9. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "55b5886a-9120-4240-9783-42b71efbe4e0",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797636200520
+      },
+      {
+        "executionId": "d66353d7-75b2-4ac3-84e5-fa8f69061700",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797636449210
+      },
+      {
+        "executionId": "d66353d7-75b2-4ac3-84e5-fa8f69061700",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797636486760
+      }
+    ]
+  }
+}

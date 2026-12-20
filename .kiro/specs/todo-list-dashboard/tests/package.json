@@ -1,0 +1,13 @@
+{
+  "name": "todo-list-dashboard-property-tests",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Development-only property-test harness for the Todo List Dashboard. Loads the shipped js/app.js under Node and runs property/unit tests with fast-check. Never referenced by index.html; not part of the dashboard's shipped source set.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node runner.js"
+  },
+  "devDependencies": {
+    "fast-check": "^3.23.2"
+  }
+}

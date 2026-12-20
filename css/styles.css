@@ -1,0 +1,358 @@
+/* Todo List Dashboard styles.
+ *
+ * This file is the single shipped stylesheet. It contains no external
+ * references of any kind: everything is defined locally, using only the
+ * system font stack and the color tokens declared below.
+ *
+ * Contrast ratios quoted in the comments are computed with the WCAG 2.x
+ * relative-luminance formula for the stated token pair (Requirement
+ * 11.4: every text/background pair used for body text is at least
+ * 4.5:1).
+ *
+ * Color tokens and their text/background contrast ratios:
+ *   --color-bg          #ffffff  (page background)
+ *   --color-surface     #f4f5f7  (raised surfaces: rows, banners)
+ *   --color-text        #1f2328  on --color-bg     -> 15.8:1
+ *   --color-text        #1f2328  on --color-surface-> 14.4:1
+ *   --color-muted       #495057  on --color-bg     ->  8.2:1
+ *   --color-done-text   #3f434b  on --color-bg     ->  9.0:1
+ *   --color-error-text  #8c1d18  on --color-error-bg #fcedec -> 8.0:1
+ *   --color-on-accent   #ffffff  on --color-accent #1e6b3c -> 6.0:1
+ *   --color-on-ink      #ffffff  on --color-ink    #1f2328 -> 15.8:1
+ *   --color-done-title  #14532d  on --color-done-bg #d9f0e2 -> 7.6:1
+ */
+
+/* ------------------------------------------------------------------ */
+/* Tokens                                                              */
+/* ------------------------------------------------------------------ */
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #f4f5f7;
+  --color-text: #1f2328;
+  --color-muted: #495057;
+  --color-done-text: #3f434b;
+  --color-ink: #1f2328;
+  --color-accent: #1e6b3c;
+  --color-accent-border: #1e6b3c;
+  --color-on-accent: #ffffff;
+  --color-on-ink: #ffffff;
+  --color-error-text: #8c1d18;
+  --color-error-bg: #fcedec;
+  --color-error-border: #8c1d18;
+  --color-done-bg: #d9f0e2;
+  --color-done-border: #14532d;
+  --color-done-title: #14532d;
+  --color-border: #c9ccd1;
+  --space-section: 2.5rem; /* consistent separation between sections */
+  --space-gap: 0.75rem;
+}
+
+/* ------------------------------------------------------------------ */
+/* Base typography (Requirement 11.4: base body font size >= 16px)      */
+/* ------------------------------------------------------------------ */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-size: 16px; /* explicit base body font size (Requirement 11.4) */
+  line-height: 1.5;
+  color: var(--color-text);    /* 15.8:1 on --color-bg */
+  background-color: var(--color-bg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 1rem;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Page container */
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+/* ------------------------------------------------------------------ */
+/* Section layout (Requirement 11.1: four visually separated sections, */
+/* each with a heading and consistent spacing; no overlap)            */
+/* ------------------------------------------------------------------ */
+section {
+  margin-top: 0;
+  margin-bottom: var(--space-section); /* consistent spacing after every
+                                         section, so boundaries are
+                                         identifiable without overlap */
+  padding-bottom: var(--space-section);
+  border-bottom: 1px solid var(--color-border);
+}
+
+section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+h2 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin: 0 0 var(--space-gap) 0;
+  color: var(--color-text); /* 15.8:1 on --color-bg */
+}
+
+/* Shared message area (Requirements 3.4, 3.5, 11.5 hooks) */
+#message-region {
+  display: block;
+  min-height: 1.5rem;
+  margin: 0 0 var(--space-section) 0;
+}
+
+/* Error message regions in the Todo and Quick Links sections. */
+#task-error,
+#link-error {
+  min-height: 1.5rem;
+  margin: var(--space-gap) 0;
+  color: var(--color-error-text); /* 8.9:1 on --color-error-bg */
+  background-color: var(--color-error-bg);
+  border: 1px solid var(--color-error-border);
+  border-radius: 4px;
+  padding: 0.25rem 0.5rem;
+}
+
+#task-error:empty,
+#link-error:empty {
+  background-color: transparent;
+  border-color: transparent;
+  padding: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* Forms and controls                                                  */
+/* ------------------------------------------------------------------ */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-gap);
+}
+
+label {
+  color: var(--color-text); /* 15.8:1 on --color-bg */
+}
+
+input[type="text"] {
+  font-size: 1rem;
+  padding: 0.375rem 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  color: var(--color-text);        /* >= 14:1 on --color-bg */
+  background-color: var(--color-bg);
+  min-width: 12rem;
+  flex: 1 1 10rem;
+}
+
+input[type="text"]:focus,
+button:focus,
+a:focus {
+  outline: 2px solid var(--color-accent-border);
+  outline-offset: 1px;
+}
+
+button,
+.button {
+  font-size: 1rem;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--color-ink);
+  border-radius: 4px;
+  color: var(--color-on-ink);   /* 15.8:1 on --color-ink */
+  background-color: var(--color-ink);
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent-border);
+  color: var(--color-on-accent); /* 6.0:1 on --color-accent */
+}
+
+/* ------------------------------------------------------------------ */
+/* Focus Timer section (Requirements 5.1, 5.6)                        */
+/* ------------------------------------------------------------------ */
+#timer-display {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0 0 var(--space-gap) 0;
+  color: var(--color-text); /* 15.8:1 on --color-bg */
+  font-variant-numeric: tabular-nums;
+}
+
+#timer-controls {
+  display: flex;
+  gap: var(--space-gap);
+}
+
+/* Requirement 5.6: finished-timer completion indication. The timer
+   controller reveals #timer-completion (by removing the `hidden`
+   attribute) when the countdown reaches 00:00, and it stays displayed
+   until reset or a new start removes it again. Additionally, adding
+   the `timer-finished` class to the timer section (or the display)
+   highlights the whole section, so the completion state is visible
+   on the page in more than one way. */
+#timer-completion {
+  display: block;
+  margin: var(--space-gap) 0;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--color-done-border);
+  border-radius: 4px;
+  background-color: var(--color-done-bg);
+  color: var(--color-done-title); /* 7.6:1 on --color-done-bg */
+  font-weight: 700;
+}
+
+#section-timer.timer-finished,
+#timer-display.timer-finished {
+  border-radius: 4px;
+}
+
+#section-timer.timer-finished {
+  background-color: var(--color-done-bg);
+  padding: 0.75rem;
+  border-bottom-color: var(--color-done-border);
+}
+
+#timer-display.timer-finished {
+  color: var(--color-done-title); /* >= 7:1 on --color-done-bg */
+}
+
+/* ------------------------------------------------------------------ */
+/* Todo List rows (Requirement 8.5 done styling)                       */
+/* ------------------------------------------------------------------ */
+#task-list,
+#link-list {
+  list-style: none;
+  margin: var(--space-gap) 0 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap);
+}
+
+/* Task row markup contract for the render engine (task 6.6):
+     <li class="task-row" data-id="...">
+        <button class="task-toggle" data-action="task-toggle" ...>...</button>
+        <span class="task-title">…text…</span>
+        … edit / delete controls …
+     </li>
+   The done state is expressed as BOTH `li.task-row.done` and
+   `li.task-row[data-done="true"]`, so the controller can use either
+   hook; each selector below handles both forms. */
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-gap);
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background-color: var(--color-bg);
+}
+
+.task-title {
+  flex: 1 1 auto;
+  color: var(--color-text); /* 15.8:1 on --color-bg */
+  overflow-wrap: anywhere;
+}
+
+/* Checked completion indicator: an outlined square when not done; a
+   filled accent square with a white check glyph when done. */
+.task-toggle {
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+  border: 2px solid var(--color-muted);
+  color: var(--color-bg);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.task-toggle::before {
+  content: "";
+}
+
+/* Visually distinct done-task treatment (Requirement 8.5): checked
+   indicator, tinted row, and a struck-through, differently colored
+   task title. Removing the done class/attribute restores the
+   not-completed styling above, because these rules match only the
+   done state. */
+.task-row.done,
+.task-row[data-done="true"] {
+  background-color: var(--color-done-bg);
+  border-color: var(--color-done-border);
+}
+
+.task-row.done .task-toggle,
+.task-row[data-done="true"] .task-toggle {
+  background-color: var(--color-accent);
+  border-color: var(--color-done-border);
+  color: var(--color-on-accent); /* 6.0:1 for the check glyph */
+}
+
+.task-row.done .task-toggle::before,
+.task-row[data-done="true"] .task-toggle::before {
+  content: "\2713"; /* check mark glyph */
+}
+
+.task-row.done .task-title,
+.task-row[data-done="true"] .task-title {
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  font-style: italic;
+  color: var(--color-done-title); /* 7.6:1 on --color-done-bg */
+}
+
+/* Edit-mode affordances rendered inside a task row (task 6.4). */
+.task-row .task-edit-input {
+  flex: 1 1 auto;
+}
+
+/* ------------------------------------------------------------------ */
+/* Quick Links section (Requirement 10): link buttons are anchors      */
+/* ------------------------------------------------------------------ */
+.link-list-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-gap);
+}
+
+a.link-button {
+  flex: 1 1 auto;
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid var(--color-accent-border);
+  border-radius: 4px;
+  background-color: var(--color-accent);
+  color: var(--color-on-accent); /* 6.0:1 on --color-accent */
+  text-decoration: underline;
+}
+
+a.link-button:visited {
+  color: var(--color-on-accent); /* keep 6.0:1 after visiting */
+}
+
+/* Row-level secondary actions (task delete, link delete). */
+.task-row button,
+.link-list-item button {
+  font-size: 1rem;
+  padding: 0.25rem 0.5rem;
+}

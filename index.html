@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <!-- Shared message area: rendered by the app for save-failure and
+         restore-error notifications (Requirements 3.4, 3.5, 11.5). -->
+    <output id="message-region" aria-live="polite"></output>
+
+    <!-- Section 1: Greeting (Requirements 4.1, 4.3, 4.4, 4.5). -->
+    <section id="section-greeting" aria-labelledby="greeting-heading">
+      <h2 id="greeting-heading">Greeting</h2>
+      <p id="greeting-salutation"></p>
+      <p id="greeting-time"></p>
+      <p id="greeting-date"></p>
+    </section>
+
+    <!-- Section 2: Focus Timer (Requirements 5.1, 5.3, 5.5, 5.6). -->
+    <section id="section-timer" aria-labelledby="timer-heading">
+      <h2 id="timer-heading">Focus Timer</h2>
+      <p id="timer-display" aria-live="off">25:00</p>
+      <p id="timer-completion" hidden>Focus session complete.</p>
+      <div id="timer-controls">
+        <button type="button" id="timer-start" data-action="timer-start">Start</button>
+        <button type="button" id="timer-stop" data-action="timer-stop">Stop</button>
+        <button type="button" id="timer-reset" data-action="timer-reset">Reset</button>
+      </div>
+    </section>
+
+    <!-- Section 3: Todo List (Requirements 6, 7, 8, 9). -->
+    <section id="section-todo" aria-labelledby="todo-heading">
+      <h2 id="todo-heading">Todo List</h2>
+      <form id="task-add-form">
+        <label for="task-text-input">New task</label>
+        <input type="text" id="task-text-input" name="taskText"
+               autocomplete="off">
+        <button type="submit" id="task-add-button" data-action="task-add">Add task</button>
+      </form>
+      <p id="task-error" role="alert"></p>
+      <ul id="task-list"></ul>
+    </section>
+
+    <!-- Section 4: Quick Links (Requirement 10). -->
+    <section id="section-links" aria-labelledby="links-heading">
+      <h2 id="links-heading">Quick Links</h2>
+      <form id="link-add-form">
+        <label for="link-name-input">Name</label>
+        <input type="text" id="link-name-input" name="linkName"
+               autocomplete="off">
+        <label for="link-url-input">URL</label>
+        <input type="text" id="link-url-input" name="linkUrl"
+               autocomplete="off">
+        <button type="submit" id="link-add-button" data-action="link-add">Add link</button>
+      </form>
+      <p id="link-error" role="alert"></p>
+      <ul id="link-list"></ul>
+    </section>
+  </main>
+
+  <!-- Classic script (no type="module") as the LAST element of <body> so the
+       page works when opened directly via file://. -->
+  <script src="js/app.js"></script>
+</body>
+</html>
