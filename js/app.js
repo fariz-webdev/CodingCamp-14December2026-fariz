@@ -782,6 +782,25 @@
   }
 
   // ---------------------------------------------------------------------
+  // Requirements 1.2, 1.3, 1.4, 2.1, 2.2, 5.2, 5.3: apply the given
+  // theme to the document element and update the toggle button's ARIA
+  // attributes. Sets docElement.dataset.theme to drive the entire CSS
+  // cascade through the [data-theme="dark"] selector. Updates aria-pressed
+  // (true when Dark_Mode is active) and aria-label (names the mode that
+  // will be applied on the NEXT activation, not the current one).
+  // Defined at the IIFE top level so it is reachable both from the DOM
+  // wiring block and from the DashboardCore export (test harness).
+  // ---------------------------------------------------------------------
+  function applyTheme(theme, docElement, btn) {
+    docElement.dataset.theme = theme;
+    btn.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+    btn.setAttribute(
+      'aria-label',
+      theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
+    );
+  }
+
+  // ---------------------------------------------------------------------
   // Pure core namespace: validation predicates, collection operations,
   // salutation selection, timer transitions, storage mapping, and the
   // guarded persistence boundary (state, notify hook, load/persist).
@@ -824,7 +843,8 @@
     persist: persist,
     toggleTheme: toggleTheme,
     resolveInitialTheme: resolveInitialTheme,
-    persistTheme: persistTheme
+    persistTheme: persistTheme,
+    applyTheme: applyTheme
   };
 
   // Expose the pure logic namespace for the browser and for tests.
@@ -1620,6 +1640,28 @@
       renderTasks();
       renderLinks();
       startControllers();
+
+      // Requirements 1.2, 1.3, 1.4, 2.1, 2.2, 3.1, 3.2, 5.2, 5.3:
+      // Theme boot + click wiring. resolveInitialTheme picks the saved
+      // preference, falls back to the OS media query, then to "light".
+      // The click handler toggles, persists, and re-applies the theme
+      // within the same synchronous interaction so the cascade updates
+      // instantly and the new preference is durable across reloads.
+      var themeBtn = byId('theme-toggle');
+      if (themeBtn) {
+        var initialTheme = resolveInitialTheme(
+          resolveStorage(undefined),
+          typeof window !== 'undefined' ? window.matchMedia : null
+        );
+        applyTheme(initialTheme, document.documentElement, themeBtn);
+
+        themeBtn.addEventListener('click', function () {
+          var current = document.documentElement.dataset.theme || 'light';
+          var next = toggleTheme(current);
+          persistTheme(next, resolveStorage(undefined));
+          applyTheme(next, document.documentElement, themeBtn);
+        });
+      }
     }
 
     if (document.readyState === 'loading') {

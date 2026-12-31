@@ -6,8 +6,8 @@ Implement the dark/light mode toggle in three incremental steps: (1) add the pur
 
 ## Tasks
 
-- [ ] 1. Add ThemeController pure functions to `js/app.js`
-  - [-] 1.1 Implement `toggleTheme`, `resolveInitialTheme`, and `persistTheme`
+- [x] 1. Add ThemeController pure functions to `js/app.js`
+  - [x] 1.1 Implement `toggleTheme`, `resolveInitialTheme`, and `persistTheme`
     - Inside the existing IIFE, add `tld.theme.v1` to `STORAGE_KEYS`.
     - Implement `toggleTheme(currentTheme)`: returns `"dark"` when given `"light"` and `"light"` when given `"dark"`.
     - Implement `resolveInitialTheme(storage, matchMediaFn)`: reads `STORAGE_KEYS.theme` from `storage`; if the stored value is `"light"` or `"dark"` returns it; otherwise reads `matchMediaFn("(prefers-color-scheme: dark)").matches` (guarded with `typeof` check) and returns `"dark"` if true; defaults to `"light"`. Wraps the storage read in `try/catch`.
@@ -49,11 +49,11 @@ Implement the dark/light mode toggle in three incremental steps: (1) add the pur
     - Test: stored value is neither `"light"` nor `"dark"` → falls back to OS preference.
     - _Requirements: 3.3, 4.2_
 
-- [~] 2. Checkpoint — ensure all ThemeController tests pass
+- [x] 2. Checkpoint — ensure all ThemeController tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
-- [ ] 3. Add Dark_Mode CSS token overrides to `css/styles.css`
-  - [~] 3.1 Add `[data-theme="dark"]` token block
+- [x] 3. Add Dark_Mode CSS token overrides to `css/styles.css`
+  - [x] 3.1 Add `[data-theme="dark"]` token block
     - Add a `[data-theme="dark"]` rule block after the existing `:root` block.
     - Override all color tokens with the dark-mode values from the design document's token table.
     - Do not change any other rule — only add the new selector block.
@@ -65,13 +65,13 @@ Implement the dark/light mode toggle in three incremental steps: (1) add the pur
     - Assert contrast >= 4.5 for each pair: `--color-text` / `--color-bg`, `--color-muted` / `--color-bg`, `--color-on-accent` / `--color-accent`, `--color-done-title` / `--color-done-bg`, `--color-error-text` / `--color-error-bg`.
     - _Requirements: 6.1, 6.2, 6.3, 6.4, 6.5_
 
-- [ ] 4. Add ThemeToggle button to `index.html` and wire DOM side-effects in `js/app.js`
-  - [~] 4.1 Add `#theme-toggle` button to `index.html` and position it in `css/styles.css`
+- [x] 4. Add ThemeToggle button to `index.html` and wire DOM side-effects in `js/app.js`
+  - [x] 4.1 Add `#theme-toggle` button to `index.html` and position it in `css/styles.css`
     - In `index.html`, add `<div id="theme-controls"><button type="button" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">&#9728;&#65038;</button></div>` immediately before `<main>`.
     - Add a `#theme-controls` rule in `css/styles.css` for top-right fixed positioning.
     - _Requirements: 1.1, 5.1, 5.4, 5.5_
 
-  - [~] 4.2 Implement `applyTheme` and boot/click wiring in `js/app.js`
+  - [x] 4.2 Implement `applyTheme` and boot/click wiring in `js/app.js`
     - In the DOM-wiring section of `js/app.js`, implement `applyTheme(theme, docElement, btn)`: sets `docElement.dataset.theme`, updates `btn.setAttribute("aria-pressed", ...)`, and updates `btn.setAttribute("aria-label", ...)` with `"Switch to light mode"` or `"Switch to dark mode"` as appropriate.
     - In the boot sequence of `js/app.js`, call `resolveInitialTheme` using `resolveStorage(undefined)` and `window.matchMedia`, then call `applyTheme` with the result.
     - Add a `click` event listener on `#theme-toggle` that calls `toggleTheme`, then `persistTheme`, then `applyTheme`.
@@ -89,7 +89,7 @@ Implement the dark/light mode toggle in three incremental steps: (1) add the pur
     - Test: `applyTheme("light", ...)` sets `docElement.dataset.theme === "light"`.
     - _Requirements: 2.1, 2.2_
 
-- [~] 5. Final checkpoint — ensure all tests pass
+- [x] 5. Final checkpoint — ensure all tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes

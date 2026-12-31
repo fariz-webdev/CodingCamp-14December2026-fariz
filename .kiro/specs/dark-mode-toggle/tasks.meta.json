@@ -11,6 +11,11 @@
         "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
         "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
         "timestamp": 1797724466539
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797756986728
       }
     ],
     "2. Checkpoint — ensure all ThemeController tests pass": [
@@ -18,6 +23,16 @@
         "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
         "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
         "timestamp": 1797724459151
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797756990994
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385316232
       }
     ],
     "3.1 Add `[data-theme=\"dark\"]` token block": [
@@ -25,6 +40,16 @@
         "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
         "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
         "timestamp": 1797724459766
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385319424
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385401991
       }
     ],
     "4.1 Add `#theme-toggle` button to `index.html` and position it in `css/styles.css`": [
@@ -32,6 +57,16 @@
         "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
         "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
         "timestamp": 1797724459885
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385407406
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385487631
       }
     ],
     "4.2 Implement `applyTheme` and boot/click wiring in `js/app.js`": [
@@ -39,6 +74,16 @@
         "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
         "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
         "timestamp": 1797724460046
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385494886
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385666028
       }
     ],
     "5. Final checkpoint — ensure all tests pass": [
@@ -46,6 +91,37 @@
         "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
         "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
         "timestamp": 1797724460255
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385674707
+      },
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385780426
+      }
+    ],
+    "1. Add ThemeController pure functions to `js/app.js`": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1797756986793
+      }
+    ],
+    "3. Add Dark_Mode CSS token overrides to `css/styles.css`": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385402096
+      }
+    ],
+    "4. Add ThemeToggle button to `index.html` and wire DOM side-effects in `js/app.js`": [
+      {
+        "executionId": "41d7e864-b46c-4f99-a26c-c2cc6cf8b2dc",
+        "chatSessionId": "sess_46013beb-05f8-4edf-90f6-059380a6c143",
+        "timestamp": 1798385666120
       }
     ]
   }
